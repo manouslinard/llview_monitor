@@ -41,7 +41,7 @@ EMAIL_TO=
 
 - `SSH_TARGET` is what you normally type after `ssh` (or your alias from `~/.ssh/config`).
 - `SSH_OPTIONS` only if you normally pass extra flags, e.g. `-i C:\Users\you\.ssh\id_ed25519`.
-- `SMTP_PASSWORD` is a Gmail **App Password**. Enable 2-Step Verification first, then create one at <https://myaccount.google.com/apppasswords> (see [Google's guide](https://support.google.com/accounts/answer/185833)). A [youtube tutorial](https://www.youtube.com/watch?v=hi4PwMoUw2s) on Gmail SMTP setup may also help, but it may be out of date.
+- `SMTP_PASSWORD` is a Gmail **App Password**. Enable 2-Step Verification first, then create one at <https://myaccount.google.com/apppasswords> (see [Google's guide](https://support.google.com/accounts/answer/185833)) or this [youtube tutorial](https://www.youtube.com/watch?v=hi4PwMoUw2s).
 - `EMAIL_TO` empty = send to `SMTP_USER`. 
 
 ---
